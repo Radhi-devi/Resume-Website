@@ -11,9 +11,9 @@
    * from https://dashboard.emailjs.com/ to activate direct email delivery.
    */
   var EMAILJS_CONFIG = {
-    PUBLIC_KEY: 'YOUR_EMAILJS_PUBLIC_KEY',
-    SERVICE_ID: 'YOUR_EMAILJS_SERVICE_ID',
-    TEMPLATE_ID: 'YOUR_EMAILJS_TEMPLATE_ID',
+    PUBLIC_KEY: 'Z-Nsjaqb37c6dRxFP',
+    SERVICE_ID: 'service_kmklide',
+    TEMPLATE_ID: 'template_mtnr0be',
     RECIPIENT_EMAIL: 'radhidevi794@gmail.com'
   };
 
